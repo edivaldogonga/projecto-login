@@ -1,0 +1,51 @@
+@charset "UTF-8" ;
+
+/* Telas pequenas: até 600px
+Celular: 600px até 768
+Tablet: 768px até 992px
+Desktop: 992px até 1200px
+Grandes telas: acima de 1200px
+*/
+
+@media screen and (min-width:530px) and (max-width:992px) {
+    body{
+        background-image: linear-gradient( -55deg , rgb(46, 204, 204), rgb(48, 163, 235), rgba(0, 0, 139, 0.288), rgba(69, 116, 96, 0.89));
+    }
+    section#login {
+        width: 80vw;
+
+    }
+
+    section#login > div#imagem {
+        float: left;
+        width: 30%;
+        height: 100%;
+    }
+
+    section#login > div#form {
+        float: right;
+        width: 70%;
+    }
+}
+
+@media screen and (min-width: 992px)  {
+    body{
+        background-image: linear-gradient( 55deg , rgb(46, 204, 204), rgb(48, 163, 235), rgba(0, 0, 139, 0.288), rgba(69, 116, 96, 0.89));
+    }
+    section#login{
+        width: 950px;
+    }
+
+    section#login > div#imagem {
+        float: left;
+        width: 50%;
+        height:100%;
+    }
+
+    section#login div#form {
+        float: right;
+        width: 50%;
+    
+    }
+    
+}
